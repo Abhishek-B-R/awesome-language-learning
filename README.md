@@ -67,6 +67,7 @@
 - [Studiling](https://studiling.com/) - Grammar guides from A1 to C2 for German, English, Spanish, French, Italian, Georgian, Polish, Portuguese, Turkish and Ukrainian, explained in any of those 10 languages, with tables, examples, common mistakes and exercises. Free, no account needed.
 - [Lexpad](https://lexpad.app/) - Vocabulary notebook for words you meet yourself, in 81 languages and any language pair. Save a word with its sentence from web pages, YouTube and Netflix subtitles (browser extension), your own video files, podcasts or Kindle lookups, and AI writes the card. Reviews use Leitner boxes or an FSRS schedule. Web, iOS, Android, Mac and Windows. Free plan, paid Pro plan.
 - [Lingo Arena](https://lingo-arena.com/) - AI practice app for English and French (CEFR A1-C2) and Japanese (JLPT N5-N1), with vocabulary and grammar questions matched to your level, explanations and AI conversation that corrects your messages. Web, iOS and Android (APK). Limited free plan, paid Pro.
+- [VocaDeck](https://vocadeck.fulinlabs.com/) - Web flashcards for your own vocabulary: paste a list or CSV, or let AI pull words from a screenshot or pasted text, then review with spaced repetition. Free, no account; decks stay in the browser on that device.
 
 ### Free Courses & Audio
 
