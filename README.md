@@ -65,6 +65,7 @@
 - [KioskNews](https://kiosknews.app/) - Free newsstand with headlines from newspapers in 41 countries, each in the language it publishes in, linked to the original article. No account needed.
 - [10000words.io](https://10000words.io/) - Vocabulary trainer for the 10,000 most common words in German, French, Spanish, English and Swedish, practised between any two of them, with verb drills, sentence games, listening practice and short stories from A1 to C2. Free.
 - [Studiling](https://studiling.com/) - Grammar guides from A1 to C2 for German, English, Spanish, French, Italian, Georgian, Polish, Portuguese, Turkish and Ukrainian, explained in any of those 10 languages, with tables, examples, common mistakes and exercises. Free, no account needed.
+- [Lexpad](https://lexpad.app/) - Vocabulary notebook for words you meet yourself, in 81 languages and any language pair. Save a word with its sentence from web pages, YouTube and Netflix subtitles (browser extension), your own video files, podcasts or Kindle lookups, and AI writes the card. Reviews use Leitner boxes or an FSRS schedule. Web, iOS, Android, Mac and Windows. Free plan, paid Pro plan.
 
 ### Free Courses & Audio
 
