@@ -69,6 +69,7 @@
 - [Lingo Arena](https://lingo-arena.com/) - AI practice app for English and French (CEFR A1-C2) and Japanese (JLPT N5-N1), with vocabulary and grammar questions matched to your level, explanations and AI conversation that corrects your messages. Web, iOS and Android (APK). Limited free plan, paid Pro.
 - [VocaDeck](https://vocadeck.fulinlabs.com/) - Web flashcards for your own vocabulary: paste a list or CSV, or let AI pull words from a screenshot or pasted text, then review with spaced repetition. Free, no account; decks stay in the browser on that device.
 - [Hibota](https://hibota.com/) - Browser extension that shows two subtitles at once on Netflix, YouTube and the streaming sites of TV broadcasters in many countries, with word lookups and Anki export. Free without limit where the site already has both subtitles; AI translation for missing languages and word lookups have a daily free allowance, unlimited with a paid plan. Chrome, Edge, Firefox (also on Android) and Safari (Mac, iPhone, iPad).
+- [Shumok](https://shumok.app/) - Web reader for learning German, French, Spanish, Italian or English with stories graded from A1 to C2 and read aloud with each word highlighted. Click a word to see its meaning in that sentence and its dictionary form, then save it or export it to Anki. Paid subscription or one-time lifetime purchase.
 
 ### Free Courses & Audio
 
