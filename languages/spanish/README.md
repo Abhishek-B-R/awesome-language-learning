@@ -17,6 +17,7 @@ Resources for learning Spanish, organized by skill.
 - [StudySpanish](https://studyspanish.com/) - Structured grammar lessons with audio and quizzes.
 - [Conjuguemos](https://conjuguemos.com/) - Verb conjugation drills and vocabulary games.
 - [Guía Extranjeros Verb Trainer](https://guiaextranjeros.es/en/entrenador-verbos/) - Free conjugation trainer with 956 verbs and 16 tenses in everyday sentences, no sign-up.
+- [Espanido](https://espanido.com/) - Spanish grammar topics from beginner to advanced, each with an explanation, examples and exercises, plus verb conjugation practice. On the web, iOS and Android. Free practice, paid Premium.
 
 ## Vocabulary & Dictionaries
 
