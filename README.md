@@ -78,6 +78,7 @@
 - [TortoLingua](https://tortolingua.com/) - Reader with short texts matched to your level in 10 languages. Tap a word or sentence for a translation in context; words you mark come back in later texts. Audio for the built-in texts and import of your own EPUB, MOBI and TXT books. Web, iOS, Android and Windows. Free, with no ads, subscriptions or in-app purchases.
 - [Language Shadowing](https://nasimimamedov.com/lab/shadowing) - Web tool for shadowing and dictation practice with YouTube videos in 25 European languages, with automatic pauses between sentences, pitch-preserving speed control, local voice recording and curated tracks for English, IELTS, German and Spanish. Free, no account needed.
 - [VoiceHue](https://voicehue.com/speaking-practice) - Browser-based AI tutor for spoken role-play scenarios and read-aloud practice, with inline grammar feedback and slow replay. 8 free turns a day as a guest or 20 with a free account; paid plans raise the limit.
+- [BattleLingo](https://battlelingo.com/) - Browser game for practicing Korean or English with eight mini-games, such as typing, sentence ordering, listening and dictation, in 1v1, 2v2 and 3v3 match rooms, five-game relays, tournaments or against an AI bot. Free; match rooms and the AI bot need a login.
 
 ### Free Courses & Audio
 
