@@ -74,6 +74,7 @@
 - [YTVT](https://ytvt.app/) - Chrome and Edge extension that adds real-time AI dubbing and bilingual subtitles to videos and livestreams playing in a browser tab. 15 free minutes, then paid plans.
 - [Earworm](https://github.com/kasiablaszczyk114-afk/earworm) - Claude Code skill that turns the first 10 minutes of a YouTube video into lessons with corrected captions, a translation of every sentence, a vocabulary list chosen by level, practice games and an Anki deck. Mac or Linux. Free under CC BY-NC 4.0, but Claude Code needs a paid Claude plan.
 - [Kamo](https://kamo.school/en/) - iOS and Android app with A1-C1 courses in English, German, Spanish and Polish, with grammar explained in a language you already speak, such as Ukrainian, Polish, Czech or Slovak. Illustrated words with audio and spaced repetition, story lessons and word games. Part of every level is free; a Pro subscription unlocks the rest.
+- [Langoset](https://langoset.com/) - Vocabulary app with short daily rounds, spaced repetition and recorded audio for every word and example sentence. English for speakers of 20 other languages, and Spanish, Japanese, French, Korean, German, Italian, Chinese, Portuguese, Turkish, Arabic, Russian or Hindi from English. Web, iOS and Android. Courses of the 300 most common words are free, other courses start free, and a paid Plus plan unlocks everything.
 
 ### Free Courses & Audio
 
