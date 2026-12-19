@@ -79,6 +79,7 @@
 - [Language Shadowing](https://nasimimamedov.com/lab/shadowing) - Web tool for shadowing and dictation practice with YouTube videos in 25 European languages, with automatic pauses between sentences, pitch-preserving speed control, local voice recording and curated tracks for English, IELTS, German and Spanish. Free, no account needed.
 - [VoiceHue](https://voicehue.com/speaking-practice) - Browser-based AI tutor for spoken role-play scenarios and read-aloud practice, with inline grammar feedback and slow replay. 8 free turns a day as a guest or 20 with a free account; paid plans raise the limit.
 - [BattleLingo](https://battlelingo.com/) - Browser game for practicing Korean or English with eight mini-games, such as typing, sentence ordering, listening and dictation, in 1v1, 2v2 and 3v3 match rooms, five-game relays, tournaments or against an AI bot. Free; match rooms and the AI bot need a login.
+- [Twinread](https://twinread.exotools.dev/) - Browser extension for Chrome, Edge and Firefox that shows a translation under each paragraph of a web page and a second subtitle line on YouTube, translated on your computer by default. Also opens PDF and EPUB files and saves words with their sentence. Free without an account, with 100 saved words; unlimited words and Anki export are paid.
 
 ### Free Courses & Audio
 
