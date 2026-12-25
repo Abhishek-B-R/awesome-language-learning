@@ -114,6 +114,7 @@
 - [WordReference Forums](https://forum.wordreference.com/) - Long-running forums for nuanced vocabulary and grammar questions in many language pairs.
 - [Conversation Exchange](https://www.conversationexchange.com/) - Find partners for face-to-face, correspondence or chat language exchange.
 - [Penfolk](https://penfolk.app/) - Free pen pal and language exchange app on the web and iPhone, with Android in beta. Find people by country, language and interests, then write a slow letter or chat. Optional paid Supporter plan.
+- [TandemCafe](https://tandemcafe.com/) - Free language exchange site where you post an ad to find a tandem partner nearby or online, with a directory of language cafés and conversation groups worldwide. Members must be 18 or older and can block or report others. Interface in 8 languages.
 
 ---
 
