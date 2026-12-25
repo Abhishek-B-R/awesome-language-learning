@@ -28,6 +28,10 @@ Resources for learning Korean, organized by skill.
 - [Better Korean Dictionary](https://openmeasurestudio.com/bkd/) - Free, ad-supported iOS and Android dictionary that works offline, with Hanja word families and comparisons of similar words.
 - [Lightning TOPIK](https://lightning-topik.com/) - iOS and Android vocabulary app for TOPIK levels 1 to 6 with 10,498 words, each with an animation, example sentence and audio, reviewed with spaced repetition. Works offline. Free with five new words a day on iOS and free with ads on Android; a one-time purchase removes the limit or the ads.
 
+## Reading & Writing
+
+- [Wagzak Hangul & ABC](https://wagzak.io/en/hangul) - iOS and Android app for writing Hangul by hand, with the stroke order of 51 letters, then tracing of 719 syllables and 2,169 Korean words with a picture and audio. Screens and word meanings in 51 languages. Free with ads; a subscription removes the ads and unlocks all words.
+
 ## Guides & Tips
 
 - [90 Day Korean](https://www.90daykorean.com/) - Guides and articles for learning Korean efficiently, from Hangul to conversation.
