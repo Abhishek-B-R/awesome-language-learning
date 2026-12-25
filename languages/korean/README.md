@@ -32,6 +32,10 @@ Resources for learning Korean, organized by skill.
 
 - [Wagzak Hangul & ABC](https://wagzak.io/en/hangul) - iOS and Android app for writing Hangul by hand, with the stroke order of 51 letters, then tracing of 719 syllables and 2,169 Korean words with a picture and audio. Screens and word meanings in 51 languages. Free with ads; a subscription removes the ads and unlocks all words.
 
+## Practice & Immersion
+
+- [MalmoonClick](https://malmoonclick.com/) - Korean learning site with digital textbooks, typing, sentence-order, listening and vocabulary games, a 466-question maze escape room, and an AI tutor that corrects your Korean in conversation. Five game rounds and five AI tutor turns are free without an account, a free account opens more games, and unlimited AI tutoring and live Zoom classes are paid.
+
 ## Guides & Tips
 
 - [90 Day Korean](https://www.90daykorean.com/) - Guides and articles for learning Korean efficiently, from Hangul to conversation.
